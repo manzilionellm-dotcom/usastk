@@ -26,9 +26,9 @@ export default function Guide() {
           <p className="mt-3 leading-7">{"If the app is available, open it and check which sign-in method it accepts. A provider login, a playlist address and an app-store account are different things. Ask for the instructions for that player without sharing passwords or playlist links in a public post."}</p>
           <h2 className="mt-8 text-xl font-semibold">{"Run one short test before a longer subscription"}</h2>
           <p className="mt-3 leading-7">{"Ask when the pass starts. Once the player is ready, test an authorized stream on the same TV and Wi-Fi you usually watch. Check sound, remote navigation and reopening the app after leaving it. If you only get an offer of an Android APK for your Vega OS stick, ask for the name of a compatible published player before paying."}</p>
-          <p className="mt-3 leading-7"><a href="https://wa.me/447307410512?text=Hi%20Firestick%20USA%2C%20please%20confirm%20a%20compatible%20player%20and%20day%20pass%20for%20my%20exact%20Fire%20TV%20model%3A" className="text-blue-300 underline">{"Ask about a day pass for my Fire TV model"}</a></p>
           <h2 className="mt-8 text-xl font-semibold">Sources</h2>
           <ul><li><a href="https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices.html" className="text-blue-300 underline">{"Amazon's Fire TV model and operating system table"}</a></li><li><a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=G201640900" className="text-blue-300 underline">{"Amazon device identification and app compatibility"}</a></li></ul>
+          <p className="mt-3 leading-7"><a href="https://wa.me/447307410512?text=Hi%20Firestick%20USA%2C%20please%20confirm%20a%20compatible%20player%20and%20day%20pass%20for%20my%20exact%20Fire%20TV%20model%3A" className="text-blue-300 underline">{"Ask about a day pass for my Fire TV model"}</a></p>
       </article>
       <SiteFooter />
     </main>
