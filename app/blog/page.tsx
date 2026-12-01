@@ -19,6 +19,11 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    href: "/blog/can-my-fire-tv-stick-run-an-iptv-app",
+    title: "Can my Fire TV Stick run the IPTV app I want?",
+    blurb: "Identify the model, distinguish Fire OS from Vega OS and confirm the exact app before paying.",
+  },
+  {
     href: "/faq/fire-tv-iphone-remote-second-stick",
     title: "When the iPhone remote finds only one Fire TV Stick",
     blurb: "Add the missing Stick in the Fire TV app and confirm which screen responds.",
