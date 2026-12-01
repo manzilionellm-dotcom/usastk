@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq/buffering",
     "/faq/fire-tv-iphone-remote-second-stick",
     "/blog",
+    "/blog/iptv-app-fire-tv-stick-4k-select",
     "/blog/firestick-setup-usa",
     "/blog/iptv-buffering-firestick",
     "/blog/iptv-smart-tv-usa",

@@ -19,6 +19,11 @@ export const metadata: Metadata = {
 
 const POSTS = [
   {
+    "href": "/blog/iptv-app-fire-tv-stick-4k-select",
+    "title": "Will My IPTV App Work on a Fire TV Stick 4K Select?",
+    "blurb": "Check the exact Fire TV Stick model, find a compatible IPTV player in the Amazon Appstore and test playback before buying a plan."
+  },
+  {
     href: "/faq/fire-tv-iphone-remote-second-stick",
     title: "When the iPhone remote finds only one Fire TV Stick",
     blurb: "Add the missing Stick in the Fire TV app and confirm which screen responds.",
