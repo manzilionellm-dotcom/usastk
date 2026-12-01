@@ -60,7 +60,7 @@ export default function PlaybackStability() {
     <JsonLd data={faq} /><JsonLd data={product} />
     <main className={styles.article}>
       <Link href="/faq">All questions</Link>
-      <h1>{title}</h1>
+      <h1 id="page-heading" tabIndex={-1}>{title}</h1>
       <p>{description}</p>
       <p>Stable playback means the picture starts, keeps moving with synchronized audio and resumes after a brief interruption. Website availability, stream availability and the viewing experience measure different things.</p>
       <h2>Compare playback on the Fire TV Stick you own</h2>
