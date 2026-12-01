@@ -71,7 +71,25 @@ export const metadata: Metadata = {
   },
 };
 
-const faq = FAQ_BANK;
+const faq = [
+  {
+    "q": "Which IPTV is best for a Fire TV Stick in 2026?",
+    "a": "Start with the exact Fire TV model. Amazon lists Fire OS and Vega OS devices under the Fire TV Stick name. Find a compatible player in the store on that device, confirm local rights to the stream and test it at the resolution and time you normally watch."
+  },
+  {
+    "q": "Is there a Firestick IPTV service that never freezes?",
+    "a": "A website can load while its video stalls. For each provider, time the first moving picture and log pauses on a one-hour authorized stream. Repeat during evening viewing with the same device, feed, resolution and connection. This page has no matched playback logs establishing a winning service."
+  },
+  {
+    "q": "Can I compare a US Firestick test with a Canadian recommendation?",
+    "a": "Use the US result as a record for that city, network and device. For a Canadian household, repeat the same test on the Canadian connection and verify program rights there. A result on Fire OS also needs a separate check before applying it to a Vega OS device."
+  },
+  {
+    "q": "Is IPTV legal on a Fire TV in the United States?",
+    "a": "IPTV is a way to deliver video. The copyright owner generally controls public performance of copyrighted audiovisual works, subject to legal exceptions. Ask who authorizes the particular program in the United States. Installing an app or paying for a day pass does not establish that permission."
+  },
+  ...FAQ_BANK,
+];
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -132,9 +150,7 @@ export default function FaqPage() {
           {H1}
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-[#A8AEBC]">
-          Ten short answers for Firestick buyers in the USA — trial, setup,
-          buffering, cable, sports. If yours is not here, WhatsApp with your
-          city and device.
+          Check your Fire TV model first, then test startup, interruptions and recovery on the connection you use at home.
         </p>
 
         <div className="mt-8">
@@ -149,6 +165,26 @@ export default function FaqPage() {
             Ask on WhatsApp — city + device
           </a>
         </div>
+
+        <section aria-labelledby="firestick-comparison" className="mt-12 space-y-4">
+          <h2 className="text-2xl font-medium" id="firestick-comparison">Firestick playback comparison</h2>
+          <ol className="list-decimal space-y-2 pl-6">
+            <li>Look up your model under Settings, My Fire TV, About. Check the supported operating system in <a className="underline" href="https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices.html">Amazon’s device specifications</a>.</li>
+            <li>Use one stream resolution and one player version. Test two services at similar evening times and reverse their order on a second night.</li>
+            <li>Record every failed start and interruption. A webpage availability check cannot measure your TV’s rendered picture.</li>
+          </ol>
+          <table className="w-full text-left">
+            <caption className="py-2 text-left font-medium">What to compare on each stick</caption>
+            <thead><tr><th scope="col">Test</th><th scope="col">Write down</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Start</th><td>Seconds from selecting a stream to the first moving frame.</td></tr>
+              <tr><th scope="row">Watch</th><td>Stall count and total seconds stalled in one hour.</td></tr>
+              <tr><th scope="row">Reconnect</th><td>After a 15-second Wi-Fi interruption, seconds to recovery and whether Play was needed.</td></tr>
+            </tbody>
+          </table>
+          <p>One screen costs USD 5 for 24 hours, USD 15 for one month or USD 65 for one year. <Link className="underline" href="/free-trial">Check the USD 5 day pass</Link>.</p>
+          <p>U.S. rights reference: <a className="underline" href="https://www.copyright.gov/title17/92chap1.html#106">Copyright Act, section 106</a>.</p>
+        </section>
 
         <AioCitationHooks className="mt-14" title="Questions" items={faq} />
 
