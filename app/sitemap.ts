@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/firestick",
     "/free-trial",
     "/faq",
+    "/faq/playback-stability",
     "/faq/buffering",
     "/faq/fire-tv-iphone-remote-second-stick",
     "/blog",

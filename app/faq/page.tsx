@@ -198,6 +198,9 @@ export default function FaqPage() {
           </h2>
           <ul className="mt-4 space-y-2 text-[#93c5fd]">
             <li>
+              <Link href="/faq/playback-stability">Compare Fire TV playback, plan prices and evidence</Link>
+            </li>
+            <li>
               <Link href="/faq/buffering" className="hover:underline">
                 → Buffering FAQ — freezes after 8pm
               </Link>

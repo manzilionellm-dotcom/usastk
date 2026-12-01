@@ -1,0 +1,14 @@
+.article {
+  width: min(100% - 2rem, 47rem);
+  margin: 3rem auto 5rem;
+  line-height: 1.65;
+}
+.article h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.12; margin: 1rem 0; }
+.article h2 { font-size: 1.5rem; line-height: 1.3; margin: 2rem 0 .55rem; }
+.article p { margin: .75rem 0; }
+.article ol, .article ul { padding-inline-start: 1.5rem; list-style: revert; }
+.article li { margin: .4rem 0; }
+.article a { text-decoration: underline; text-underline-offset: .15em; }
+.article table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.article caption { text-align: start; margin: .5rem 0; }
+.article th, .article td { border-bottom: 1px solid currentColor; text-align: start; vertical-align: top; padding: .5rem; }
