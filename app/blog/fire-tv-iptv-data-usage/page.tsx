@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function Guide() {
   return (
     <main className="min-h-screen bg-[#0B0E16] text-[#F5F6F8]">
-      <SiteHeader active="guide" />
+      <SiteHeader active="guide" neutral />
       <article className="mx-auto max-w-3xl px-5 py-14 md:px-8">
         <h1 id="page-heading" tabIndex={-1} className="text-4xl leading-tight">{title}</h1>
         <p className="mt-6 text-lg">{"A stream averaging 6 megabits per second transfers about 2.7 GB per hour, or 243 GB over 30 days at three hours a day. That is an arithmetic example, not a measured IPTV service rate. Fire TV data consumption depends on the stream, viewing time and background traffic."}</p>
@@ -35,7 +35,7 @@ export default function Guide() {
         <h2 className="mt-8 text-xl font-semibold">Source and further reading</h2>
         <p className="mt-3"><a href="https://help.netflix.com/en/node/87" className="text-blue-300 underline">Netflix Help Center: data use and playback settings</a> (comparison example only, not a measurement of this service).</p>
       </article>
-      <SiteFooter />
+      <SiteFooter neutral />
     </main>
   );
 }
