@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const POSTS = [
-  {"href":"/blog/fire-tv-iptv-data-usage","title":"How Much Data Does IPTV Use on Fire TV?","blurb":"Estimate streaming data per hour and month, check your internet allowance and measure one viewing session before buying a plan."},
+  {"href":"/blog/fire-tv-iptv-data-usage","title":"How Much Data Does IPTV Use on Fire TV?","blurb":"Estimate streaming data per hour and month, check your internet allowance and measure one authorized viewing session."},
   {
     "href": "/blog/iptv-app-fire-tv-stick-4k-select",
     "title": "Will My IPTV App Work on a Fire TV Stick 4K Select?",
