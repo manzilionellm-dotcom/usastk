@@ -95,7 +95,7 @@ export function SiteFooter({ neutral = false }: { neutral?: boolean } = {}) {
           <ul className="mt-3 space-y-2 text-sm text-[#A8AEBC]">
             <li><Link className="transition hover:text-[#F5F6F8]" href="/">Home</Link></li>
             <li><Link className="transition hover:text-[#F5F6F8]" href="/firestick">Firestick setup</Link></li>
-            <li><Link className="transition hover:text-[#F5F6F8]" href="/free-trial">Free 24h trial</Link></li>
+            <li><Link className="transition hover:text-[#F5F6F8]" href="/free-trial">24-hour day pass</Link></li>
             <li><Link className="transition hover:text-[#F5F6F8]" href="/faq">FAQ</Link></li>
             <li><Link className="transition hover:text-[#F5F6F8]" href="/blog">Guides</Link></li>
             <li><Link className="transition hover:text-[#F5F6F8]" href="/devices">Devices</Link></li>
