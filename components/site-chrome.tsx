@@ -87,7 +87,7 @@ export function SiteFooter({ neutral = false }: { neutral?: boolean } = {}) {
           </Link>
           <p className="mt-3 text-xs text-[#6E7585]">iptvforfirestickusa.com</p>
           <p className="mt-3 max-w-xs text-sm text-[#A8AEBC]">
-            Firestick setup and 24h trial via WhatsApp. City + device — no public playlist.
+            Firestick setup and prepaid USD 5 day pass via WhatsApp. City + device — no public playlist.
           </p>
         </div>
         <div>
@@ -115,7 +115,7 @@ export function SiteFooter({ neutral = false }: { neutral?: boolean } = {}) {
             </li>
             <li>
               <a className="transition hover:text-[#F5F6F8]" href={whatsappHref(WA_PREFILL.trial)} target="_blank" rel="noopener noreferrer">
-                24h trial on WhatsApp
+                Ask about the USD 5 day pass on WhatsApp
               </a>
             </li>
           </ul>

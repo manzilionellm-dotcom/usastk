@@ -17,9 +17,9 @@ export function whatsappHref(message: string, ref?: string) {
 }
 
 export const WA_PREFILL = {
-  firestick: "Hi — IPTV Firestick USA + 24h trial. City + device:",
-  faq: "Hi — IPTV USA question (trial / Firestick). City + device:",
-  guide: "Hi — Firestick IPTV USA + trial. City + device:",
+  firestick: "Hi — IPTV Firestick USA + USD 5 day pass. City + device:",
+  faq: "Hi — IPTV USA question (day pass / Firestick). City + device:",
+  guide: "Hi — Firestick IPTV USA + USD 5 day pass. City + device:",
   trial: "Hi, I am interested in the USD 5 day pass. My Fire TV model and city:",
   day: "Hi, I am interested in the prepaid 24-hour pass at USD 5. Can you confirm my location and device?",
   plan1: "Hi, I am interested in one month at USD 15. Can you confirm my location and device?",

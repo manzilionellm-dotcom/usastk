@@ -168,7 +168,7 @@ export default function Page() {
         <section id="guides" className="mt-20">
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-medium">Guides</h2>
           <p className="mt-2 max-w-2xl text-[#A8AEBC]">
-            Written notes for Firestick setup, night buffering, Smart TV, and the 24h trial.
+            Written notes for Firestick setup, night buffering, Smart TV, and the prepaid USD 5 day pass.
           </p>
           <ul className="mt-6 space-y-2 text-sm">
             <li>
@@ -192,8 +192,8 @@ export default function Page() {
               </Link>
             </li>
             <li>
-              <Link className="text-[#25D366]" href="/blog/firestick-24h-trial">
-                24h Firestick trial — no credit card
+              <Link className="text-[#25D366]" href="/free-trial">
+                24-hour Firestick day pass — USD 5
               </Link>
             </li>
           </ul>
@@ -202,7 +202,7 @@ export default function Page() {
         <section id="devices" className="mt-20">
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-medium">Devices</h2>
           <p className="mt-2 max-w-2xl text-[#A8AEBC]">
-            The trial request is on WhatsApp. Install steps depend on the device.
+            Ask about the prepaid USD 5 day pass on WhatsApp. Install steps depend on the device.
           </p>
           <ul className="mt-6 space-y-2 text-sm">
             <li>
@@ -223,7 +223,7 @@ export default function Page() {
         <section id="cities" className="mt-20">
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-medium">Cities</h2>
           <p className="mt-2 max-w-2xl text-[#A8AEBC]">
-            Start the 24h trial on the Wi-Fi you watch from. The plan amounts are the same in each city.{" "}
+            If the USD 5 day pass is available for your device, test it on the Wi-Fi you watch from. The plan amounts are the same in each city.{" "}
             <Link className="text-[#25D366]" href="/cities">
               All US cities
             </Link>

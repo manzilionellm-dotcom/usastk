@@ -40,7 +40,7 @@
   },
   "i18n": {
     "en": {
-      "description": "Firestick IPTV in the United States. WhatsApp setup, 7 MOTION player, and a private 24-hour trial. Login details stay in the chat.",
+      "description": "Firestick IPTV in the United States. WhatsApp setup, 7 MOTION player, and a prepaid 24-hour pass for USD 5. Login details stay in the chat.",
       "productDescription": "IPTV For Firestick USA subscription, term: {name}. Ordered on WhatsApp. Private access, no public playlist.",
       "faq": [
         {
@@ -69,7 +69,7 @@
         },
         {
           "q": "Can I watch live sports on Firestick?",
-          "a": "Many US buyers come for a Sunday game or a playoff night. Availability varies by event and week. Use the 24 hour trial on your Firestick, in your city, such as New York, Dallas, Los Angeles, or Miami, and see whether that night holds before you pick a duration."
+          "a": "Many US buyers come for a Sunday game or a playoff night. Availability varies by event and week. If available, use the prepaid USD 5 day pass on your Firestick, in your city, such as New York, Dallas, Los Angeles, or Miami, and see whether that night holds before you pick a duration."
         },
         {
           "q": "Can I use more than one Firestick or TV?",
@@ -81,21 +81,21 @@
         },
         {
           "q": "Do I need 4K, a TV guide (EPG), or a VPN?",
-          "a": "4K needs a 4K stick, a strong network, and a 4K feed. A regular Firestick at 1080p is enough for most rooms. 7 MOTION includes an EPG. A VPN is not required to start in a typical US home and can add delay. A required VPN is a forum myth. Test the 24 hour trial first without one."
+          "a": "4K needs a 4K stick, a strong network, and a 4K feed. A regular Firestick at 1080p is enough for most rooms. 7 MOTION includes an EPG. A VPN is not required to start in a typical US home and can add delay. A required VPN is a forum myth. If available, test the prepaid USD 5 day pass first without one."
         }
       ],
       "geoFaq": [
         {
           "q": "How do I get IPTV on Firestick in the USA?",
-          "a": "Message WhatsApp with your US city and that you have a Firestick. The walkthrough follows the 7 MOTION path in about 5 to 10 minutes and starts a private 24 hour trial. Access stays in the chat. Login details stay on that thread. This site does not post a playlist file to download."
+          "a": "Message WhatsApp with your US city and that you have a Firestick. The walkthrough follows the 7 MOTION path in about 5 to 10 minutes and lets you ask about the prepaid USD 5 day pass. Access stays in the chat. Login details stay on that thread. This site does not post a playlist file to download."
         },
         {
           "q": "What is the 7 MOTION path?",
-          "a": "The path is seven short steps: message WhatsApp, start the 24 hour trial, prep the Firestick, install 7 MOTION, enter the chat details, watch a night at home, then pick a duration only if it holds. Login details stay in that chat. There is no playlist file to download on this site."
+          "a": "The path is seven short steps: message WhatsApp, confirm availability and payment for the USD 5 day pass, prep the Firestick, install 7 MOTION, enter the chat details, watch a night at home, then pick a duration only if it holds. Login details stay in that chat. There is no playlist file to download on this site."
         },
         {
           "q": "Where do the login details come from?",
-          "a": "They stay in WhatsApp. After you message with your city and device, the trial details arrive in that same chat. This site does not post a playlist file for you to download, and it does not ask you to hunt one on the open web. Use the thread you already opened."
+          "a": "They stay in WhatsApp. After you message with your city and device, the day-pass details arrive in that same chat. This site does not post a playlist file for you to download, and it does not ask you to hunt one on the open web. Use the thread you already opened."
         },
         {
           "q": "How do I start the 24-hour Firestick pass?",
@@ -107,7 +107,7 @@
         },
         {
           "q": "Where do I see pricing and how do I contact you?",
-          "a": "Plan cards are on the home page pricing section at the plans anchor. The published terms are 24 hours for USD 5, one month for USD 15 and one year for USD 65. Questions and the 24 hour trial stay on WhatsApp. Send your city and device. There is no email checkout on this site."
+          "a": "Plan cards are on the home page pricing section at the plans anchor. The published terms are 24 hours for USD 5, one month for USD 15 and one year for USD 65. Ask about the prepaid USD 5 day pass on WhatsApp. Send your city and device. There is no email checkout on this site."
         }
       ],
       "trialFaq": [
@@ -121,7 +121,7 @@
         },
         {
           "q": "What is 7 MOTION and when do I get it?",
-          "a": "On Firestick we suggest 7 MOTION when it is offered. It is a short player start on the same WhatsApp thread, preferred for a calmer night at home. You still decide after the trial holds. The player and the steps stay in that chat, so you are not hunting a file on the open web."
+          "a": "On Firestick we suggest 7 MOTION when it is offered. It is a short player start on the same WhatsApp thread, preferred for a calmer night at home. You still decide after evaluating playback during the paid day pass. The player and the steps stay in that chat, so you are not hunting a file on the open web."
         },
         {
           "q": "Do I need a plan before the day pass ends?",
@@ -129,7 +129,7 @@
         },
         {
           "q": "Where is the Firestick setup guide?",
-          "a": "The short Firestick setup is on the firestick page, and the longer 7 MOTION guide is on the Firestick setup USA blog page. The FAQ page answers trial, buffering, devices, and payment. All of them start from WhatsApp with your city and device. This site does not publish a public playlist."
+          "a": "The short Firestick setup is on the firestick page, and the longer 7 MOTION guide is on the Firestick setup USA blog page. The FAQ page answers day-pass, buffering, devices, and payment questions. All of them start from WhatsApp with your city and device. This site does not publish a public playlist."
         }
       ],
       "bufferingFaq": [
@@ -143,11 +143,11 @@
         },
         {
           "q": "4K Max still buffers?",
-          "a": "Turn the hardware decoder on and the software decoder off. The buffering FAQ states 25 Mbps for one stick, and an Ethernet adapter around $15 fixes most apartments. The guide says a software decoder overheats a 4K Max. Use a 5 GHz network or Ethernet, then retest on the 24 hour trial."
+          "a": "Turn the hardware decoder on and the software decoder off. The buffering FAQ states 25 Mbps for one stick, and an Ethernet adapter around $15 fixes most apartments. The guide says a software decoder overheats a 4K Max. Use a 5 GHz network or Ethernet, then retest during the paid day pass."
         },
         {
           "q": "Do I need a new Firestick?",
-          "a": "A new Firestick is needed only if the stick is a 2018 second generation model on a 2.4 GHz band. Otherwise trial first on the device you already own. A Lite stick is fine at 1080p and a 4K Max is calmer for sport. Send the model with your city on WhatsApp before you replace it."
+          "a": "A new Firestick is needed only if the stick is a 2018 second generation model on a 2.4 GHz band. Otherwise, if available, test the paid day pass on the device you already own. A Lite stick is fine at 1080p and a 4K Max is calmer for sport. Send the model with your city on WhatsApp before you replace it."
         }
       ]
     }
