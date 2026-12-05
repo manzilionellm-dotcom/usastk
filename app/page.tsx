@@ -51,16 +51,17 @@ const jsonLd = serviceOfferGraph({
   products: productNodes(),
 });
 
+const setupSteps = [
+  { name: "Identify your Fire TV Stick", text: "In Settings, open About and note the exact model. Check whether it uses Fire OS or Vega OS." },
+  { name: "Check the app for your model", text: "Look for a compatible player in the Appstore on that device. An Android APK is not a Vega OS app." },
+  { name: "Confirm the setup before paying", text: "Ask support to confirm the player for your model. Enter private access details only in the confirmed app." },
+];
+
 const howTo = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  name: "Install IPTV on Amazon Firestick",
-  totalTime: "PT10M",
-  step: [
-    { "@type": "HowToStep", name: "Enable unknown sources", text: "Settings → My Fire TV → Developer Options → Apps from Unknown Sources." },
-    { "@type": "HowToStep", name: "Install Downloader", text: "Search the Amazon store for Downloader by AFTVnews and install it." },
-    { "@type": "HowToStep", name: "Add the player + login", text: "Confirm the player with support and use your private access details in the app." },
-  ],
+  name: "Check and set up a compatible Fire TV Stick player",
+  step: setupSteps.map((step, index) => ({ "@type": "HowToStep", position: index + 1, ...step })),
 };
 
 export default function Page() {
@@ -106,7 +107,7 @@ export default function Page() {
           {[
             { t: "24-hour pass", d: "24 hours on one screen for USD 5." },
             { t: "Clear prices", d: "24h USD 5 · month USD 15 · year USD 65" },
-            { t: "3-step setup", d: "Unknown sources → Downloader → player" },
+            { t: "3-step setup", d: "Identify the model → check Appstore compatibility → confirm setup" },
             { t: "Human support", d: "One WhatsApp number for this brand" },
           ].map((item) => (
             <article key={item.t} className="rounded-2xl border border-[#2A3142] bg-[#141824] p-5">
@@ -143,16 +144,18 @@ export default function Page() {
         <section id="setup" className="mt-20">
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-medium">Firestick setup</h2>
           <ol className="mt-6 grid gap-4 md:grid-cols-3">
-            {["Enable Apps from Unknown Sources", "Install Downloader from the Amazon store", "We send the player + login on WhatsApp"].map((step, i) => (
-              <li key={step} className="rounded-2xl border border-[#2A3142] bg-[#141824] p-5">
+            {setupSteps.map((step, i) => (
+              <li key={step.name} className="rounded-2xl border border-[#2A3142] bg-[#141824] p-5">
                 <span className="text-xs font-semibold text-[#FF4D5C]">Step {i + 1}</span>
-                <p className="mt-2 text-[#F5F6F8]">{step}</p>
+                <h3 className="mt-2 font-semibold text-[#F5F6F8]">{step.name}</h3>
+                <p className="mt-2 text-[#A8AEBC]">{step.text}</p>
               </li>
             ))}
           </ol>
           <p className="mt-4 text-sm text-[#A8AEBC]">
-            Full walkthrough: <Link className="text-[#25D366]" href="/firestick">/firestick</Link> ·{" "}
-            <Link className="text-[#25D366]" href={GUIDE_PATH}>Firestick setup USA</Link>
+            Full walkthrough: <Link className="text-[#25D366]" href="/firestick">Fire TV Stick setup by model</Link> ·{" "}
+            <Link className="text-[#25D366]" href={GUIDE_PATH}>Firestick setup USA</Link> ·{" "}
+            <Link className="text-[#25D366]" href="/blog/iptv-app-fire-tv-stick-4k-select">4K Select and Vega OS compatibility</Link>
           </p>
         </section>
 
