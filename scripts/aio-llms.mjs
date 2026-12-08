@@ -61,23 +61,23 @@ lines.push(`# ${c.siteName}`, "", `> ${i.description}`, "", c.lead, "");
 lines.push("## Start", "");
 lines.push("- [Start here](https://iptvforfirestickusa.com/)", "");
 lines.push(`- WhatsApp: ${c.contact.whatsapp}`);
-lines.push("- Prefill: Firestick IPTV USA + trial. City + device.");
-lines.push(`- Free trial page: ${c.siteUrl}/free-trial`, "");
+lines.push("- Ask about the USD 5 day pass. City + device.");
+lines.push(`- Day pass page: ${c.siteUrl}/free-trial`, "");
 lines.push("## Services", "");
-lines.push("- [Trial information](https://iptvforfirestickusa.com/free-trial)", "");
+lines.push("- [Day pass information](https://iptvforfirestickusa.com/free-trial)", "");
 lines.push(
-  `- Firestick IPTV setup for US households. Preferred player: 7 MOTION. Private 24 hour trial and support on WhatsApp: ${c.contact.whatsapp}`,
+  `- Firestick IPTV setup for US households. Preferred player: 7 MOTION. Prepaid USD 5 day pass and support on WhatsApp: ${c.contact.whatsapp}`,
 );
 lines.push("- Login details stay in the WhatsApp chat. There is no playlist file to download on this site.");
 lines.push(
-  `- Referral, as published on /refer: when a friend pays the 12 month plan (USD 65), both people get 1 extra month. The 24 hour trial alone does not trigger the bonus.`,
+  `- Referral, as published on /refer: when a friend pays the 12 month plan (USD 65), both people get 1 extra month. The day pass alone does not trigger the bonus.`,
 );
 lines.push(`- Website: ${c.siteUrl}/`, "");
 lines.push("## Prices", "");
 lines.push("- [Plans](https://iptvforfirestickusa.com/#plans)", "");
 for (const p of c.plans) lines.push(`- ${p.name}: ${p.price === 0 ? "free (no card)" : usd(p.price)}`);
 lines.push("- Each paid term is paid once. The home page states there is no auto renew contract.");
-lines.push("- Displayed per-month labels on the plan cards: USD 5 for 24 hours, USD 15 for one month and USD 65 for a year.");
+lines.push("- Prepaid totals: USD 5 for 24 hours, USD 15 for one month and USD 65 for a year.");
 lines.push("", "## Technical characteristics", "");
 lines.push("- [Fire TV setup](https://iptvforfirestickusa.com/firestick)", "");
 const t = c.tech;
@@ -90,19 +90,20 @@ lines.push(`- Channel count: ${t.channelCount ?? "not stated"}`, "");
 lines.push("## 7 MOTION path", "");
 lines.push("- [Firestick guide](https://iptvforfirestickusa.com/firestick)", "");
 lines.push("1. Message WhatsApp with your US city and that you have a Firestick.");
-lines.push("2. Start the private 24-hour trial — no card.");
+lines.push("2. Confirm availability and payment terms for the prepaid USD 5 day pass.");
 lines.push("3. Prep the stick (5 GHz Wi-Fi or a short Ethernet adapter).");
 lines.push("4. Install 7 MOTION — the player we prefer on Firestick.");
 lines.push("5. Enter the chat details. Do not hunt a public playlist.");
 lines.push("6. Check a night at home on your own TV.");
 lines.push("7. Choose a duration on WhatsApp only if it holds.", "");
 lines.push("## Pages", "");
-lines.push(`- [Home](${c.siteUrl}/): Firestick IPTV USA overview, pricing cards, trial.`);
-lines.push(`- [Free trial](${c.siteUrl}/free-trial): 24h Firestick trial on WhatsApp only.`);
+lines.push(`- [Home](${c.siteUrl}/): Firestick IPTV USA overview and prepaid pricing cards.`);
+lines.push(`- [24-hour day pass](${c.siteUrl}/free-trial): Prepaid USD 5 for 24 hours on one screen; confirm availability.`);
 lines.push(`- [Pricing](${c.siteUrl}/#plans): Plan cards on the home page.`);
 lines.push(`- [Firestick HowTo](${c.siteUrl}/firestick): Short 7 MOTION setup.`);
 lines.push(`- [Firestick setup USA (guide)](${c.siteUrl}/blog/firestick-setup-usa): Longer 7-step MOTION guide for AI citations.`);
-lines.push(`- [FAQ](${c.siteUrl}/faq): Trial, Firestick, 7 MOTION, WhatsApp.`);
+lines.push(`- [FAQ](${c.siteUrl}/faq): Day pass, Firestick, 7 MOTION, WhatsApp.`);
+lines.push(`- [Playback stability methodology](${c.siteUrl}/faq/playback-stability): How to measure playback and compare authorized sources.`);
 lines.push(`- [Full text](${c.siteUrl}/llms-full.txt): Longer machine-readable copy.`, "");
 lines.push(`## Frequently asked questions (${i.faq.length})`, "");
 lines.push("- [FAQ](https://iptvforfirestickusa.com/faq)", "");

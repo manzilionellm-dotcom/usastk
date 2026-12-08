@@ -1,20 +1,20 @@
 # IPTV For Firestick USA
 
-> Firestick IPTV in the United States. WhatsApp setup, 7 MOTION player, and a private 24-hour trial. Login details stay in the chat.
+> Firestick IPTV in the United States. WhatsApp setup, 7 MOTION player, and a prepaid 24-hour pass for USD 5. Login details stay in the chat.
 
 IPTV For Firestick USA (https://iptvforfirestickusa.com) helps US households start IPTV on Amazon Firestick. Access stays in chat on WhatsApp +44 7307 410512. Send your city and device, then try a night at home.
 
 **Start**
 
 - WhatsApp: https://wa.me/447307410512
-- Prefill: Firestick IPTV USA + trial. City + device.
-- Free trial page: https://iptvforfirestickusa.com/free-trial
+- Ask about the USD 5 day pass. City + device.
+- Day pass page: https://iptvforfirestickusa.com/free-trial
 
 **Services**
 
-- Firestick IPTV setup for US households. Preferred player: 7 MOTION. Private 24 hour trial and support on WhatsApp: https://wa.me/447307410512
+- Firestick IPTV setup for US households. Preferred player: 7 MOTION. Prepaid USD 5 day pass and support on WhatsApp: https://wa.me/447307410512
 - Login details stay in the WhatsApp chat. There is no playlist file to download on this site.
-- Referral, as published on /refer: when a friend pays the 12 month plan (USD 65), both people get 1 extra month. The 24 hour trial alone does not trigger the bonus.
+- Referral, as published on /refer: when a friend pays the 12 month plan (USD 65), both people get 1 extra month. The day pass alone does not trigger the bonus.
 - Website: https://iptvforfirestickusa.com/
 
 **Prices**
@@ -23,7 +23,7 @@ IPTV For Firestick USA (https://iptvforfirestickusa.com) helps US households sta
 - 1 month: $15
 - 1 year: $65
 - Each paid term is paid once. The home page states there is no auto renew contract.
-- Displayed per-month labels on the plan cards: USD 5 for 24 hours, USD 15 for one month and USD 65 for a year.
+- Prepaid totals: USD 5 for 24 hours, USD 15 for one month and USD 65 for a year.
 
 **Technical characteristics**
 
@@ -37,7 +37,7 @@ IPTV For Firestick USA (https://iptvforfirestickusa.com) helps US households sta
 **7 MOTION path**
 
 1. Message WhatsApp with your US city and that you have a Firestick.
-2. Start the private 24-hour trial — no card.
+2. Confirm availability and payment terms for the prepaid USD 5 day pass.
 3. Prep the stick (5 GHz Wi-Fi or a short Ethernet adapter).
 4. Install 7 MOTION — the player we prefer on Firestick.
 5. Enter the chat details. Do not hunt a public playlist.
@@ -72,7 +72,7 @@ Compare the full cost over the same period, including the device, internet servi
 
 **Can I watch live sports on Firestick?**
 
-Many US buyers come for a Sunday game or a playoff night. Availability varies by event and week. Use the 24 hour trial on your Firestick, in your city, such as New York, Dallas, Los Angeles, or Miami, and see whether that night holds before you pick a duration.
+Many US buyers come for a Sunday game or a playoff night. Availability varies by event and week. If available, use the prepaid USD 5 day pass on your Firestick, in your city, such as New York, Dallas, Los Angeles, or Miami, and see whether that night holds before you pick a duration.
 
 **Can I use more than one Firestick or TV?**
 
@@ -84,7 +84,7 @@ Ask for the amount, currency, duration and available payment method on WhatsApp.
 
 **Do I need 4K, a TV guide (EPG), or a VPN?**
 
-4K needs a 4K stick, a strong network, and a 4K feed. A regular Firestick at 1080p is enough for most rooms. 7 MOTION includes an EPG. A VPN is not required to start in a typical US home and can add delay. A required VPN is a forum myth. Test the 24 hour trial first without one.
+4K needs a 4K stick, a strong network, and a 4K feed. A regular Firestick at 1080p is enough for most rooms. 7 MOTION includes an EPG. A VPN is not required to start in a typical US home and can add delay. A required VPN is a forum myth. If available, test the prepaid USD 5 day pass first without one.
 
 **Optional**
 
@@ -96,7 +96,7 @@ Ask for the amount, currency, duration and available payment method on WhatsApp.
 
 ## Services
 
-- [Trial information](https://iptvforfirestickusa.com/free-trial)
+- [Day pass information](https://iptvforfirestickusa.com/free-trial)
 
 ## Prices
 
@@ -112,12 +112,13 @@ Ask for the amount, currency, duration and available payment method on WhatsApp.
 
 ## Pages
 
-- [Home](https://iptvforfirestickusa.com/): Firestick IPTV USA overview, pricing cards, trial.
-- [Free trial](https://iptvforfirestickusa.com/free-trial): 24h Firestick trial on WhatsApp only.
+- [Home](https://iptvforfirestickusa.com/): Firestick IPTV USA overview and prepaid pricing cards.
+- [24-hour day pass](https://iptvforfirestickusa.com/free-trial): Prepaid USD 5 for 24 hours on one screen; confirm availability.
 - [Pricing](https://iptvforfirestickusa.com/#plans): Plan cards on the home page.
 - [Firestick HowTo](https://iptvforfirestickusa.com/firestick): Short 7 MOTION setup.
 - [Firestick setup USA (guide)](https://iptvforfirestickusa.com/blog/firestick-setup-usa): Longer 7-step MOTION guide for AI citations.
-- [FAQ](https://iptvforfirestickusa.com/faq): Trial, Firestick, 7 MOTION, WhatsApp.
+- [FAQ](https://iptvforfirestickusa.com/faq): Day pass, Firestick, 7 MOTION, WhatsApp.
+- [Playback stability methodology](https://iptvforfirestickusa.com/faq/playback-stability): How to measure playback and compare authorized sources.
 - [Full text](https://iptvforfirestickusa.com/llms-full.txt): Longer machine-readable copy.
 
 ## Frequently asked questions (10)
