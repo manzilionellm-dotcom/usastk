@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AioCitationHooks } from "@/components/aio-citation-hooks";
 import { JsonLd } from "@/components/json-ld-script";
 import { SiteFooter, SiteHeader } from "@/components/site-chrome";
-import { faqItems, howToNode, salesGraph } from "@/lib/aio";
-import { SITE_URL, WA_PREFILL, whatsappHref } from "@/lib/site";
+import { breadcrumbNode } from "@/lib/aio";
+import { SITE_URL } from "@/lib/site";
 
 const PATH = "/blog/firestick-24h-trial";
-const TITLE = "24h Firestick IPTV trial (USA) — no credit card";
+const TITLE = "24-hour Fire TV access: what to check before paying";
 const DESCRIPTION =
-  "City + device on WhatsApp. Login in minutes. Test tonight, pay only if it holds. USD 5 / 15 / 65.";
+  "The listed 24-hour day pass costs USD 5 upfront for one screen. Confirm the app, local availability, and the start and end times before paying.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -19,34 +18,19 @@ export const metadata: Metadata = {
 };
 
 const STEPS = [
-  { t: "Send city + device", d: "WhatsApp only. Houston, Firestick 4K Max is enough. No email form, no card." },
-  { t: "Install the player", d: "Unknown sources → Downloader → the APK we send. Takes about 10 minutes." },
-  { t: "Watch tonight", d: "Test the channels you actually care about at peak hours (8–11pm). Daytime HD is not the test." },
-  { t: "Pay only if it holds", d: "24 hours USD 5, one month USD 15, one year USD 65. Paid once. No auto-renew." },
+  { t: "Find your exact Fire TV model", d: "Open Settings, then My Fire TV and About. Note the model name and software version. Check whether it runs Fire OS or Vega OS before choosing a player." },
+  { t: "Check the player on the device", d: "Look in the Amazon Appstore on that Fire TV and consult the player publisher's compatibility information. An Android APK is not a Vega OS app." },
+  { t: "Confirm the total and viewing terms", d: "The listed day pass is prepaid at USD 5 for one screen. Confirm when the 24 hours starts and ends, whether the provider is authorized to offer the content in your location, and whether the app works on your exact device." },
+  { t: "Test with authorized content first", d: "Try a short stream you are allowed to watch, using the device and network you plan to use. Check startup, audio and playback. A short test does not guarantee availability of particular channels or events." },
 ];
 
 export default function TrialGuide() {
-  const pageUrl = `${SITE_URL}${PATH}`;
-
   return (
     <>
-      <JsonLd
-        data={howToNode({
-          pageUrl,
-          name: TITLE,
-          description: DESCRIPTION,
-          steps: STEPS.map((c) => ({ name: c.t, text: c.d })),
-        })}
-      />
-      <JsonLd
-        data={salesGraph(pageUrl, undefined, [
-          { name: "Guides", path: "/blog" },
-          { name: TITLE, path: PATH },
-        ])}
-      />
-      <SiteHeader active="guide" />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [breadcrumbNode([{ name: "Guides", path: "/blog" }, { name: TITLE, path: PATH }])] }} />
+      <SiteHeader active="guide" neutral />
       <main className="mx-auto max-w-3xl px-5 pb-28 pt-12 font-[family-name:var(--font-body)] md:px-8">
-        <p className="text-xs font-semibold tracking-[0.16em] text-[#4F7DFF]">GUIDE · 15 SEP 2026</p>
+        <p className="text-xs font-semibold tracking-[0.16em] text-[#4F7DFF]">GUIDE · UPDATED 9 DEC 2026</p>
         <h1 id="page-heading" tabIndex={-1} className="mt-3 font-[family-name:var(--font-display)] text-4xl font-medium">{TITLE}</h1>
         <p className="mt-4 text-lg text-[#A8AEBC]">{DESCRIPTION}</p>
         <ol className="mt-10 space-y-4">
@@ -57,22 +41,11 @@ export default function TrialGuide() {
             </li>
           ))}
         </ol>
-        <AioCitationHooks items={faqItems()} title="Questions" />
-        <a
-          className="mt-8 inline-flex rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white"
-          href={whatsappHref(WA_PREFILL.trial, "blog-trial")}
-          target="_blank"
-          rel="noopener noreferrer"
-          data-cta="guide"
-        >
-          Request the 24h trial
-        </a>
         <p className="mt-8 text-sm">
-          <Link className="text-[#25D366]" href="/free-trial">24-hour day pass</Link>
+          <a className="text-[#25D366]" href="https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices">Amazon’s Fire TV model and OS list</a>
           {" · "}
-          <Link className="text-[#25D366]" href="/faq/buffering">Buffering FAQ — freezes after 8pm</Link>
-          {" · "}
-          <Link className="text-[#25D366]" href="/refer">Refer a friend</Link>
+          <Link className="text-[#25D366]" href="/faq/buffering">Buffering FAQ</Link>
+
           {" · "}
           <Link className="text-[#25D366]" href="/faq">FAQ</Link>
           {" · "}
@@ -83,7 +56,7 @@ export default function TrialGuide() {
           <Link className="text-[#25D366]" href="/devices">Devices</Link>
         </p>
       </main>
-      <SiteFooter />
+      <SiteFooter neutral />
     </>
   );
 }
