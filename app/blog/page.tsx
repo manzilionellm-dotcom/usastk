@@ -3,10 +3,15 @@ import Link from "next/link";
 import { AioCitationHooks } from "@/components/aio-citation-hooks";
 import { JsonLd } from "@/components/json-ld-script";
 import { SiteFooter, SiteHeader } from "@/components/site-chrome";
-import { faqItems, salesGraph } from "@/lib/aio";
+import { breadcrumbNode, faqPageNode } from "@/lib/aio";
 import { GUIDE_PATH, SITE_URL } from "@/lib/site";
 
 const PAGE_URL = `${SITE_URL}/blog`;
+const GUIDE_FAQ = [
+  { q: "How do I check whether a player supports my Fire TV?", a: "Identify the exact device model and software version, then check the Amazon Appstore listing and the app developer’s compatibility requirements." },
+  { q: "Does a speed test tell me how much data streaming uses?", a: "No. A speed test measures connection speed. Measure data consumption during a viewing session you are authorized to watch and compare it with your internet plan allowance." },
+  { q: "What should I verify before paying for streaming access?", a: "Check the total price, access period, renewal and cancellation terms, device compatibility, and the provider’s distribution authorization in your location. Do not pay if those details cannot be verified." },
+];
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -64,8 +69,8 @@ const POSTS = [
 export default function BlogIndexPage() {
   return (
     <main className="min-h-screen bg-[#0B0E16] font-[family-name:var(--font-body)] text-[#F5F6F8] antialiased">
-      <SiteHeader active="guide" />
-      <JsonLd data={salesGraph(PAGE_URL, undefined, [{ name: "Guides", path: "/blog" }])} />
+      <SiteHeader active="guide" neutral />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [faqPageNode(PAGE_URL, GUIDE_FAQ), breadcrumbNode([{ name: "Guides", path: "/blog" }])] }} />
       <article className="mx-auto max-w-3xl px-5 py-14 md:px-8 md:py-20">
         <p className="text-xs font-semibold tracking-[0.16em] text-[#4F7DFF]">GUIDES</p>
         <h1 id="page-heading" tabIndex={-1} className="mt-4 font-[family-name:var(--font-display)] text-4xl font-normal tracking-tight">Guides</h1>
@@ -94,9 +99,9 @@ export default function BlogIndexPage() {
           </Link>
           .
         </p>
-        <AioCitationHooks items={faqItems()} title="Questions" />
+        <AioCitationHooks items={GUIDE_FAQ} title="Questions" />
       </article>
-      <SiteFooter />
+      <SiteFooter neutral />
     </main>
   );
 }
