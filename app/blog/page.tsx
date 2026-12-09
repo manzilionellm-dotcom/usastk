@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { absolute: "Guides — Firestick IPTV USA" },
   description:
-    "Firestick IPTV USA guides. Setup, buffering checks, Smart TV, and the 24h trial. WhatsApp only.",
+    "Fire TV guides for setup, playback troubleshooting, Smart TV compatibility and streaming data usage.",
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
 };
@@ -42,22 +42,22 @@ const POSTS = [
   {
     href: GUIDE_PATH,
     title: "Firestick setup USA — 7 MOTION path",
-    blurb: "Seven steps, a WhatsApp trial, and a night at home on your own TV.",
+    blurb: "Device setup steps and compatibility checks for Fire TV.",
   },
   {
     href: "/blog/iptv-buffering-firestick",
     title: "Firestick buffering — 7 checks",
-    blurb: "Speed, 5 GHz, Ethernet, DNS, decoder. Then a 24h trial on your Wi-Fi.",
+    blurb: "Check Wi-Fi, Ethernet and playback settings when diagnosing interruptions.",
   },
   {
     href: "/blog/iptv-smart-tv-usa",
     title: "IPTV on Samsung / LG without a Firestick",
-    blurb: "TV store vs a $25 stick. Same 24h trial, same prices.",
+    blurb: "Compare built-in TV apps with an external streaming device.",
   },
   {
     href: "/blog/firestick-24h-trial",
-    title: "24h trial — no credit card",
-    blurb: "City + device on WhatsApp. Test tonight. Pay only if it holds.",
+    title: "24-hour access: check payment and access terms",
+    blurb: "Check the current total cost, payment conditions and access period before paying.",
   },
 ];
 
