@@ -166,6 +166,10 @@ export default function Page() {
           <Link className="text-[#25D366]" href="/faq/buffering">
             Buffering FAQ — freezes after 8pm
           </Link>
+          {" · "}
+          <Link className="text-[#25D366]" href="/faq/playback-stability">
+            Playback stability FAQ — how to measure buffering
+          </Link>
         </p>
 
         <section id="guides" className="mt-20">
