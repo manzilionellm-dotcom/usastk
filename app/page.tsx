@@ -78,11 +78,11 @@ export default function Page() {
               Live US TV on Firestick from USD 15/mo
             </h1>
             <p className="mt-5 max-w-xl text-lg text-[#A8AEBC]">
-              Confirm your Fire TV model and viewing country on WhatsApp before choosing a prepaid plan.
+              The 24-hour pass costs USD 5 for one screen. Ask separately whether a free trial is available for your device and country. Confirm player fees and the activation time before paying.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
-                href={whatsappHref(WA_PREFILL.trial)}
+                href={whatsappHref(WA_PREFILL.trial + " From https://iptvforfirestickusa.com/ — 24 hours, one screen.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta="hero"
@@ -98,7 +98,7 @@ export default function Page() {
           <ul className="grid gap-3 rounded-2xl border border-[#2A3142] bg-[#141824] p-6 text-sm text-[#A8AEBC]">
             <li>Ask for the activation time before payment</li>
             <li>No public playlist. Credentials stay private.</li>
-            <li>Works on Firestick, Smart TV, Android, iPhone</li>
+            <li>Check your model and app store before ordering</li>
             <li>Pay once per term. No auto-renew contract</li>
           </ul>
         </section>
