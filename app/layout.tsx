@@ -1,3 +1,4 @@
+import RequestGuideScript from "next/script";
 import type { Metadata, Viewport } from "next";
 import { Fraunces, DM_Sans } from "next/font/google";
 import "./globals.css";
@@ -61,7 +62,7 @@ export default function RootLayout({
         <WaClickDelegate />
         <CookieConsent />
         <AnalyticsGate />
-      </body>
+      <RequestGuideScript src="/request-guide-s18.js" strategy="afterInteractive" /></body>
     </html>
   );
 }
