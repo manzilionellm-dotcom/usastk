@@ -60,8 +60,8 @@
           "a": "Possible causes include the source, the route to your home, Wi-Fi and the player. Keep the resolution fixed. Repeat on Ethernet if available, then compare a second authorized source on the original Wi-Fi connection. Record the time of each stall and which single change affected it."
         },
         {
-          "q": "What should I know before I start?",
-          "a": "Start with a Firestick you already own and the internet in your home. Message WhatsApp with your city and device, then watch a night on your own TV before you pick a duration. The published plans are on the home page. You decide after that night whether the picture fits."
+          "q": "Can I use a Fire TV Stick 4K Select with an Android player?",
+          "a": "The Fire TV Stick 4K Select runs Vega OS. An Android APK cannot run on that system. Search the Amazon Appstore on the stick for a compatible player. Check the sign-in options and any app fee with the publisher before buying a day pass."
         },
         {
           "q": "How does Firestick IPTV compare to cable?",
@@ -80,8 +80,8 @@
           "a": "Ask for the amount, currency, duration and available payment method on WhatsApp. Tell support whether you already have a compatible Fire TV player. Keep passwords, payment details and private playlist addresses out of your initial message. Verify the terms before deciding whether to switch."
         },
         {
-          "q": "Do I need 4K, a TV guide (EPG), or a VPN?",
-          "a": "4K needs a 4K stick, a strong network, and a 4K feed. A regular Firestick at 1080p is enough for most rooms. 7 MOTION includes an EPG. A VPN is not required to start in a typical US home and can add delay. A required VPN is a forum myth. If available, test the prepaid USD 5 day pass first without one."
+          "q": "How can I check picture quality on my Fire TV Stick?",
+          "a": "Use an authorized video at a known resolution and check the display settings on your Fire TV Stick. A 4K label on the stick alone cannot establish the resolution of the stream. Repeat the test at your usual viewing time and record any changes in picture quality."
         }
       ],
       "geoFaq": [
@@ -147,7 +147,7 @@
         },
         {
           "q": "Do I need a new Firestick?",
-          "a": "A new Firestick is needed only if the stick is a 2018 second generation model on a 2.4 GHz band. Otherwise, if available, test the paid day pass on the device you already own. A Lite stick is fine at 1080p and a 4K Max is calmer for sport. Send the model with your city on WhatsApp before you replace it."
+          "a": "Check the exact model and whether it supports the player you need. Before replacing the stick, compare two authorized sources at the same resolution. If possible, try the same program over Ethernet. If the pauses disappear, investigate the Wi-Fi connection before buying another device."
         }
       ]
     }
