@@ -12,7 +12,7 @@ IPTV For Firestick USA (https://iptvforfirestickusa.com) helps US households sta
 
 **Services**
 
-- Firestick IPTV setup for US households. Preferred player: 7 MOTION. Prepaid USD 5 day pass and support on WhatsApp: https://wa.me/447307410512
+- Firestick IPTV setup for US households. Check player compatibility on Fire OS or Vega OS. Prepaid USD 5 day pass and support on WhatsApp: https://wa.me/447307410512
 - Login details stay in the WhatsApp chat. There is no playlist file to download on this site.
 - Referral, as published on /refer: when a friend pays the 12 month plan (USD 65), both people get 1 extra month. The day pass alone does not trigger the bonus.
 - Website: https://iptvforfirestickusa.com/
@@ -36,10 +36,10 @@ IPTV For Firestick USA (https://iptvforfirestickusa.com) helps US households sta
 
 **7 MOTION path**
 
-1. Message WhatsApp with your US city and that you have a Firestick.
+1. Note your exact Fire TV model and system in Settings, My Fire TV, About. Before step 4, verify that 7 MOTION is listed on your device’s Amazon Appstore and check the publisher. If either check fails, ask for a supported alternative. Android APKs cannot run on Vega OS.
 2. Confirm availability and payment terms for the prepaid USD 5 day pass.
 3. Prep the stick (5 GHz Wi-Fi or a short Ethernet adapter).
-4. Install 7 MOTION — the player we prefer on Firestick.
+4. Check device compatibility and use a supported player. On Vega OS, use a listed Appstore player.
 5. Enter the chat details. Do not hunt a public playlist.
 6. Check a night at home on your own TV.
 7. Choose a duration on WhatsApp only if it holds.
@@ -62,9 +62,9 @@ Open Settings, My Fire TV, About and write down the full device model. Fire OS a
 
 Possible causes include the source, the route to your home, Wi-Fi and the player. Keep the resolution fixed. Repeat on Ethernet if available, then compare a second authorized source on the original Wi-Fi connection. Record the time of each stall and which single change affected it.
 
-**What should I know before I start?**
+**Can I use a Fire TV Stick 4K Select with an Android player?**
 
-Start with a Firestick you already own and the internet in your home. Message WhatsApp with your city and device, then watch a night on your own TV before you pick a duration. The published plans are on the home page. You decide after that night whether the picture fits.
+The Fire TV Stick 4K Select runs Vega OS. An Android APK cannot run on that system. Search the Amazon Appstore on the stick for a compatible player. Check the sign-in options and any app fee with the publisher before buying a day pass.
 
 **How does Firestick IPTV compare to cable?**
 
@@ -82,9 +82,9 @@ A living room plus a bedroom is common. How many screens can play at once is con
 
 Ask for the amount, currency, duration and available payment method on WhatsApp. Tell support whether you already have a compatible Fire TV player. Keep passwords, payment details and private playlist addresses out of your initial message. Verify the terms before deciding whether to switch.
 
-**Do I need 4K, a TV guide (EPG), or a VPN?**
+**How can I check picture quality on my Fire TV Stick?**
 
-4K needs a 4K stick, a strong network, and a 4K feed. A regular Firestick at 1080p is enough for most rooms. 7 MOTION includes an EPG. A VPN is not required to start in a typical US home and can add delay. A required VPN is a forum myth. If available, test the prepaid USD 5 day pass first without one.
+Use an authorized video at a known resolution and check the display settings on your Fire TV Stick. A 4K label on the stick alone cannot establish the resolution of the stream. Repeat the test at your usual viewing time and record any changes in picture quality.
 
 **Optional**
 

@@ -53,7 +53,7 @@ const jsonLd = serviceOfferGraph({
 
 const setupSteps = [
   { name: "Identify your Fire TV Stick", text: "In Settings, open About and note the exact model. Check whether it uses Fire OS or Vega OS." },
-  { name: "Check the app for your model", text: "Look for a compatible player in the Appstore on that device. An Android APK is not a Vega OS app." },
+  { name: "Check the app for your model", text: "Find the app on your stick’s Amazon Appstore. Verify the publisher and supported models. An Android APK is not a Vega OS app." },
   { name: "Confirm the setup before paying", text: "Ask support to confirm the player for your model. Enter private access details only in the confirmed app." },
 ];
 
@@ -98,7 +98,7 @@ export default function Page() {
           <ul className="grid gap-3 rounded-2xl border border-[#2A3142] bg-[#141824] p-6 text-sm text-[#A8AEBC]">
             <li>Ask for the activation time before payment</li>
             <li>No public playlist. Credentials stay private.</li>
-            <li>Works on Firestick, Smart TV, Android, iPhone</li>
+            <li>Confirm the app for your exact device model</li>
             <li>Pay once per term. No auto-renew contract</li>
           </ul>
         </section>
@@ -152,6 +152,21 @@ export default function Page() {
               </li>
             ))}
           </ol>
+          <nav aria-label="Choose your Fire TV system" className="mt-6 flex flex-wrap gap-3">
+            {[
+              ["Fire OS", "/firestick#step-4"],
+              ["Vega OS", "/blog/iptv-app-fire-tv-stick-4k-select#vega-player"],
+              ["Help me identify my model", "/firestick#step-1"],
+            ].map(([label, href]) => (
+              <Link key={href} href={href} className="rounded-full border border-[#25D366] px-4 py-3 text-sm text-[#25D366] hover:underline">
+                {label}
+              </Link>
+            ))}
+          </nav>
+          <p className="mt-4 text-sm text-[#A8AEBC]">
+            Check the <a className="text-[#25D366] underline" href="https://developer.amazon.com/docs/fire-tv/fire-os-overview.html">Amazon operating system guide</a>
+            {" "}and <a className="text-[#25D366] underline" href="https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices.html">device list</a> before considering an Android APK.
+          </p>
           <p className="mt-4 text-sm text-[#A8AEBC]">
             Full walkthrough: <Link className="text-[#25D366]" href="/firestick">Fire TV Stick setup by model</Link> ·{" "}
             <Link className="text-[#25D366]" href={GUIDE_PATH}>Firestick setup USA</Link> ·{" "}

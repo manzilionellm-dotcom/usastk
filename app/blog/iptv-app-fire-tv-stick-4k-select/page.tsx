@@ -21,7 +21,8 @@ export default function Guide() {
           <h2 className="mt-8 text-xl font-semibold">{"Find the model before asking for installation steps"}</h2>
           <p className="mt-3 leading-7">{"On the stick, open Settings and look under My Fire TV or Device & Software, then About. Write down the full device name, including words such as Select, Max or Plus. If the screen only gives you a model identifier, compare it with Amazon’s official device table. The box label or Amazon device record can help when the names look similar."}</p>
           <p className="mt-3 leading-7">{"An order description that says “4K” tells you too little. It describes a video capability and appears on different models. Give support the complete model name and the name of the proposed player."}</p>
-          <h2 className="mt-8 text-xl font-semibold">{"Check the app on that stick"}</h2>
+          <h2 id="vega-player" className="mt-8 scroll-mt-24 text-xl font-semibold">Check the player on Vega OS</h2>
+          <p className="mt-3 leading-7">Look for 7 MOTION on your Vega OS stick before paying. An Android APK cannot run on Vega OS. If there is no compatible listing, ask for a supported alternative.</p>
           <p className="mt-3 leading-7">{"Search for the player in the Amazon Appstore using the stick you plan to watch on. Match the publisher and look at the compatible devices in the listing. If the player is missing, ask its publisher whether a US version exists for your exact model. Keep your pass unused while you wait for that answer."}</p>
           <p className="mt-3 leading-7">{"If the app is available, open it and check which sign-in method it accepts. A provider login, a playlist address and an app-store account are different things. Ask for the instructions for that player without sharing passwords or playlist links in a public post."}</p>
           <h2 className="mt-8 text-xl font-semibold">{"Run one short test before a longer subscription"}</h2>

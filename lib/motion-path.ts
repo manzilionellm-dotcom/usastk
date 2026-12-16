@@ -4,19 +4,19 @@ import { SITE_NAME, SITE_URL, WHATSAPP_E164, WHATSAPP_HREF_BASE } from "@/lib/si
 export const MOTION_STEPS = [
   {
     name: "Message WhatsApp",
-    text: "One note is enough: Firestick IPTV USA + trial, plus your US city and that you have a Firestick. The prefill is ready — no email form.",
+    text: "Open Settings, My Fire TV, About. Include your exact model, operating system and city when you ask about player compatibility.",
   },
   {
-    name: "Start the 24-hour trial",
-    text: "You get a private 24-hour trial, no card. Check it on your own TV. Access stays in the chat — we do not publish a public playlist on this site.",
+    name: "Check the 24-hour options",
+    text: "Ask whether a trial is available. The separate prepaid day pass costs USD 5 for one screen. Confirm the start and end times before payment.",
   },
   {
     name: "Prep the Firestick",
     text: "Put the Firestick on 5 GHz Wi-Fi, or a short Ethernet adapter if you have one. Lite is fine at 1080p; 4K Max is calmer for sport.",
   },
   {
-    name: "Install 7 MOTION",
-    text: "On Firestick we prefer 7 MOTION — faster start, less sideload from a forum. The player and steps arrive on the same WhatsApp thread.",
+    name: "Check 7 MOTION on your device",
+    text: "Use 7 MOTION only if the Amazon Appstore on your stick lists it for your model and the publisher matches. On Vega OS, use a compatible Vega app. Android APKs cannot run on Vega OS.",
   },
   {
     name: "Enter the chat details",
@@ -35,7 +35,7 @@ export const MOTION_STEPS = [
 export const MOTION_HOWTO_NAME =
   "How to set up Firestick IPTV USA with 7 MOTION (7 steps)";
 export const MOTION_HOWTO_DESCRIPTION =
-  "Seven short steps for Firestick in the USA: WhatsApp, 24h trial, prep the stick, install 7 MOTION, enter chat details, watch a night at home, then pick a duration if it holds.";
+  "Identify your Fire TV system, verify the player and publisher in the Amazon Appstore, then confirm access and test playback.";
 
 export function motionHowToSchema(pageUrl: string) {
   return {
