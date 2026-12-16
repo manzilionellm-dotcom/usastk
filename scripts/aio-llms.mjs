@@ -66,7 +66,7 @@ lines.push(`- Day pass page: ${c.siteUrl}/free-trial`, "");
 lines.push("## Services", "");
 lines.push("- [Day pass information](https://iptvforfirestickusa.com/free-trial)", "");
 lines.push(
-  `- Firestick IPTV setup for US households. Preferred player: 7 MOTION. Prepaid USD 5 day pass and support on WhatsApp: ${c.contact.whatsapp}`,
+  `- Firestick IPTV setup for US households. Check player compatibility on Fire OS or Vega OS. Prepaid USD 5 day pass and support on WhatsApp: ${c.contact.whatsapp}`,
 );
 lines.push("- Login details stay in the WhatsApp chat. There is no playlist file to download on this site.");
 lines.push(
@@ -89,10 +89,10 @@ lines.push(`- Minimum bandwidth stated on the site: ${t.minBandwidth ?? "not sta
 lines.push(`- Channel count: ${t.channelCount ?? "not stated"}`, "");
 lines.push("## 7 MOTION path", "");
 lines.push("- [Firestick guide](https://iptvforfirestickusa.com/firestick)", "");
-lines.push("1. Message WhatsApp with your US city and that you have a Firestick.");
+lines.push("1. Note your exact Fire TV model and system in Settings, My Fire TV, About. Before step 4, verify that 7 MOTION is listed on your device’s Amazon Appstore and check the publisher. If either check fails, ask for a supported alternative. Android APKs cannot run on Vega OS.");
 lines.push("2. Confirm availability and payment terms for the prepaid USD 5 day pass.");
 lines.push("3. Prep the stick (5 GHz Wi-Fi or a short Ethernet adapter).");
-lines.push("4. Install 7 MOTION — the player we prefer on Firestick.");
+lines.push("4. Check device compatibility and use a supported player. On Vega OS, use a listed Appstore player.");
 lines.push("5. Enter the chat details. Do not hunt a public playlist.");
 lines.push("6. Check a night at home on your own TV.");
 lines.push("7. Choose a duration on WhatsApp only if it holds.", "");

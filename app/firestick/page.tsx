@@ -85,7 +85,7 @@ const steps = [
   },
   {
     name: "Install a compatible player",
-    text: "Use the listing in the Appstore for your model when available. An Android APK requires a compatible Fire OS stick. On Vega OS, look for a Vega-compatible app.",
+    text: "On Fire OS, look up 7 MOTION in the Amazon Appstore on the stick. Check the publisher and the supported models before installing. If it is missing, ask the publisher for a supported option. On Vega OS, use a listed Vega app. Android APKs cannot run there.",
   },
   {
     name: "Enter the chat details",
