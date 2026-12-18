@@ -46,7 +46,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark" style={{ colorScheme: "dark" }}>
+    <html lang="en-US" className="dark" style={{ colorScheme: "dark" }}>
       <body
         className={`${fraunces.variable} ${dmSans.variable}`}
         style={{ backgroundColor: "#0B0E16" }}

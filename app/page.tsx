@@ -16,7 +16,7 @@ import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { CITIES } from "@/lib/cities";
 import { DEVICES } from "@/lib/devices";
 
-const TITLE = "IPTV for Firestick USA — From USD 15/mo";
+const TITLE = "IPTV for Firestick USA | Setup and prepaid plans";
 const DESCRIPTION =
   "Compare prepaid Firestick plans: USD 5 for 24 hours, USD 15 for one month or USD 65 for one year. Check availability and your model on WhatsApp.";
 
@@ -24,7 +24,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: SITE_URL },
+  alternates: {
+    canonical: SITE_URL,
+    languages: { "en-US": SITE_URL, "x-default": SITE_URL },
+  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -38,12 +41,17 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
 };
 
 const jsonLd = serviceOfferGraph({
   siteUrl: SITE_URL,
   siteName: SITE_NAME,
+  pageTitle: TITLE,
   description: DESCRIPTION,
   whatsappE164: WHATSAPP_E164,
   plans: PLANS.map((p) => ({ name: p.name, price: p.price, months: p.months })),
@@ -60,8 +68,15 @@ const setupSteps = [
 const howTo = {
   "@context": "https://schema.org",
   "@type": "HowTo",
+  "@id": `${SITE_URL}/#setup`,
+  inLanguage: "en-US",
   name: "Check and set up a compatible Fire TV Stick player",
-  step: setupSteps.map((step, index) => ({ "@type": "HowToStep", position: index + 1, ...step })),
+  step: setupSteps.map((step, index) => ({
+    "@type": "HowToStep",
+    position: index + 1,
+    url: `${SITE_URL}/#setup-step-${index + 1}`,
+    ...step,
+  })),
 };
 
 export default function Page() {
@@ -75,10 +90,10 @@ export default function Page() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#6E7585]">USA · Firestick</p>
             <h1 id="page-heading" tabIndex={-1} className="mt-3 font-[family-name:var(--font-display)] text-4xl font-medium leading-tight text-[#F5F6F8] md:text-6xl">
-              Live US TV on Firestick from USD 15/mo
+              IPTV on Fire TV Stick in the USA
             </h1>
             <p className="mt-5 max-w-xl text-lg text-[#A8AEBC]">
-              Confirm your Fire TV model and viewing country on WhatsApp before choosing a prepaid plan.
+              Check whether your Fire TV Stick runs Fire OS or Vega OS before choosing a player. One screen costs USD 5 for 24 hours, USD 15 for a month or USD 65 for a year.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
@@ -142,10 +157,10 @@ export default function Page() {
         </section>
 
         <section id="setup" className="mt-20">
-          <h2 className="font-[family-name:var(--font-display)] text-3xl font-medium">Firestick setup</h2>
+          <h2 className="font-[family-name:var(--font-display)] text-3xl font-medium">Set up your Fire TV Stick in three steps</h2>
           <ol className="mt-6 grid gap-4 md:grid-cols-3">
             {setupSteps.map((step, i) => (
-              <li key={step.name} className="rounded-2xl border border-[#2A3142] bg-[#141824] p-5">
+              <li id={`setup-step-${i + 1}`} key={step.name} className="rounded-2xl border border-[#2A3142] bg-[#141824] p-5">
                 <span className="text-xs font-semibold text-[#FF4D5C]">Step {i + 1}</span>
                 <h3 className="mt-2 font-semibold text-[#F5F6F8]">{step.name}</h3>
                 <p className="mt-2 text-[#A8AEBC]">{step.text}</p>
@@ -191,7 +206,7 @@ export default function Page() {
           </p>
         </section>
 
-        <AioCitationHooks id="faq" className="mt-20" title="FAQ" items={faqItems()} />
+        <AioCitationHooks id="faq" className="mt-20" title="Fire TV compatibility, costs and playback" items={faqItems()} />
         <p className="mt-4 text-sm">
           <Link className="text-[#25D366]" href="/faq">More questions →</Link>
           {" · "}
