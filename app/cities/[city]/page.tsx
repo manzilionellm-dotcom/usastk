@@ -68,10 +68,25 @@ export default async function CityPage({ params }: Props) {
         >
           24h trial — I am in {c.name}
         </a>
+        <section className="mt-8">
+          <h2 className="text-xl font-medium">Which Fire TV player will work in {c.name}?</h2>
+          <p className="mt-2 text-[#A8AEBC]">
+            Check the model and software under Settings → My Fire TV → About. If you have a{" "}
+            <Link href="/blog/iptv-app-fire-tv-stick-4k-select" className="text-[#25D366]">
+              Fire TV Stick 4K Select
+            </Link>
+            , look for a player built for Vega OS in the Appstore on that stick. Before paying, confirm
+            that the programs you want are available in your ZIP code.
+          </p>
+        </section>
         <AioCitationHooks items={faqItems()} title="Questions" />
         <p className="mt-8 text-sm text-[#6E7585]">
           <Link href="/firestick" className="text-[#25D366]">
-            3-step Firestick setup
+            Fire TV Stick setup guide
+          </Link>
+          {" · "}
+          <Link href="/faq/buffering" className="text-[#25D366]">
+            Troubleshoot playback
           </Link>
           {" · "}
           <Link href="/cities" className="text-[#25D366]">
