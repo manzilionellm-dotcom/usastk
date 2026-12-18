@@ -52,7 +52,7 @@ export function SiteHeader({
           target="_blank"
           rel="noopener noreferrer"
           data-cta="header"
-          className="rounded-full bg-[#25D366] px-4 py-2 text-sm font-medium text-white transition hover:bg-[#1FB855]"
+          className="rounded-full bg-[#25D366] px-4 py-2 text-sm font-medium text-[#081D14] transition hover:bg-[#1FB855]"
         >
           WhatsApp
         </a>
@@ -85,7 +85,7 @@ export function SiteFooter({ neutral = false }: { neutral?: boolean } = {}) {
           <Link href="/" className="font-[family-name:var(--font-display)] text-lg font-medium tracking-tight">
             {SITE_NAME}
           </Link>
-          <p className="mt-3 text-xs text-[#6E7585]">iptvforfirestickusa.com</p>
+          <p className="mt-3 text-xs text-[#A8AEBC]">iptvforfirestickusa.com</p>
           <p className="mt-3 max-w-xs text-sm text-[#A8AEBC]">
             Firestick setup and prepaid USD 5 day pass via WhatsApp. City + device — no public playlist.
           </p>
@@ -131,7 +131,7 @@ export function SiteFooter({ neutral = false }: { neutral?: boolean } = {}) {
         </div>
       </div>
       <div className="border-t border-[#1F2433]">
-        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-5 py-6 text-xs text-[#6E7585] md:flex-row md:items-center md:px-8">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-5 py-6 text-xs text-[#A8AEBC] md:flex-row md:items-center md:px-8">
           <p>© {year} {SITE_NAME}.</p>
           <LiveStatus labels={LIVE_STATUS_LABELS} href={whatsappHref(WA_PREFILL.trial)} />
           <p>WhatsApp only · no public playlist</p>
@@ -162,7 +162,7 @@ export function WhatsAppCard({
         data-event="cta_primary"
         data-surface={surface}
         data-cta="card"
-        className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#1FB855]"
+        className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-[#081D14] transition hover:bg-[#1FB855]"
       >
         Message WhatsApp
       </a>
