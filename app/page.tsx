@@ -88,7 +88,7 @@ export default function Page() {
       <main className="mx-auto max-w-6xl px-5 pb-28 pt-10 font-[family-name:var(--font-body)] md:px-8">
         <section className="grid gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-center">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#6E7585]">USA · Firestick</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#A8AEBC]">USA · Firestick</p>
             <h1 id="page-heading" tabIndex={-1} className="mt-3 font-[family-name:var(--font-display)] text-4xl font-medium leading-tight text-[#F5F6F8] md:text-6xl">
               Live US TV on Firestick from USD 15/mo
             </h1>
@@ -101,7 +101,7 @@ export default function Page() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cta="hero"
-                className="rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white hover:bg-[#1FB855]"
+                className="rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-[#081D14] hover:bg-[#1FB855]"
               >
                 Ask about the USD 5 day pass
               </a>
@@ -141,13 +141,13 @@ export default function Page() {
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#FF4D5C]">{p.badge}</p>
                 <h3 className="mt-2 text-xl font-semibold">{p.name}</h3>
                 <p className="mt-3 text-4xl font-bold">USD {p.price}</p>
-                <p className="text-sm text-[#6E7585]">{p.perMonth}</p>
+                <p className="text-sm text-[#A8AEBC]">{p.perMonth}</p>
                 <a
                   href={whatsappHref(p.prefill)}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-cta="plan"
-                  className="mt-6 rounded-full bg-[#25D366] px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-[#1FB855]"
+                  className="mt-6 rounded-full bg-[#25D366] px-4 py-2.5 text-center text-sm font-semibold text-[#081D14] hover:bg-[#1FB855]"
                 >
                   Buy on WhatsApp
                 </a>
@@ -278,7 +278,7 @@ export default function Page() {
           <h2 className="font-[family-name:var(--font-display)] text-3xl font-medium">Cities</h2>
           <p className="mt-2 max-w-2xl text-[#A8AEBC]">
             If the USD 5 day pass is available for your device, test it on the Wi-Fi you watch from. The plan amounts are the same in each city.{" "}
-            <Link className="text-[#25D366]" href="/cities">
+            <Link className="text-[#25D366] underline underline-offset-2" href="/cities">
               All US cities
             </Link>
           </p>
