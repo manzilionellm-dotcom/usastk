@@ -92,6 +92,7 @@ export function websiteSchema() {
   return {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
+    dateModified: "2026-12-18",
     url: SITE_URL,
     name: SITE_NAME,
     description:
