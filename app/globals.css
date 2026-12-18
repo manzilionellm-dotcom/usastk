@@ -120,3 +120,16 @@ html {
 @media (display-mode: standalone) {
   body { overscroll-behavior-y: none; }
 }
+
+/* The consent dialog takes priority when the fixed controls share its space.
+   In-page links stay active regardless of the visitor's consent choice. */
+@media (max-width: 896px) {
+  body:has(.cookie-banner) :is(.wa-fab, .sticky-cta) {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  body:has(.sticky-cta) .wa-fab {
+    display: none;
+  }
+}

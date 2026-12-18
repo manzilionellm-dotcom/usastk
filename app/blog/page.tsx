@@ -15,7 +15,7 @@ const GUIDE_FAQ = [
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { absolute: "Guides — Firestick IPTV USA" },
+  title: { absolute: "Firestick IPTV USA — Setup and playback guides" },
   description:
     "Fire TV guides for setup, playback troubleshooting, Smart TV compatibility and streaming data usage.",
   alternates: { canonical: PAGE_URL },
