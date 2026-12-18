@@ -152,17 +152,34 @@ export default function Page() {
               </li>
             ))}
           </ol>
-          <nav aria-label="Choose your Fire TV system" className="mt-6 flex flex-wrap gap-3">
-            {[
-              ["Fire OS", "/firestick#step-4"],
-              ["Vega OS", "/blog/iptv-app-fire-tv-stick-4k-select#vega-player"],
-              ["Help me identify my model", "/firestick#step-1"],
-            ].map(([label, href]) => (
-              <Link key={href} href={href} className="rounded-full border border-[#25D366] px-4 py-3 text-sm text-[#25D366] hover:underline">
-                {label}
-              </Link>
-            ))}
-          </nav>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-[#2A3142]">
+            <table className="w-full text-left text-sm">
+              <caption className="sr-only">Player compatibility by Fire TV system</caption>
+              <thead className="bg-[#141824]">
+                <tr>
+                  <th scope="col" className="w-1/3 p-4">Fire TV system</th>
+                  <th scope="col" className="p-4">How to check the player</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-t border-[#2A3142]">
+                  <th scope="row" className="p-4">
+                    <Link href="/firestick#step-4" className="text-[#25D366] underline">Fire OS</Link>
+                  </th>
+                  <td className="p-4 text-[#A8AEBC]">Look up the player in the Amazon Appstore on your stick. Check the publisher and supported models.</td>
+                </tr>
+                <tr className="border-t border-[#2A3142]">
+                  <th scope="row" className="p-4">
+                    <Link href="/blog/iptv-app-fire-tv-stick-4k-select#vega-player" className="text-[#25D366] underline">Vega OS</Link>
+                  </th>
+                  <td className="p-4 text-[#A8AEBC]">Choose a listed Vega app for your model. Android APKs cannot run on Vega OS.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <Link href="/firestick#step-1" className="mt-4 inline-block rounded-full border border-[#25D366] px-4 py-3 text-sm text-[#25D366] hover:underline">
+            Help me identify my model
+          </Link>
           <p className="mt-4 text-sm text-[#A8AEBC]">
             Check the <a className="text-[#25D366] underline" href="https://developer.amazon.com/docs/fire-tv/fire-os-overview.html">Amazon operating system guide</a>
             {" "}and <a className="text-[#25D366] underline" href="https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices.html">device list</a> before considering an Android APK.
