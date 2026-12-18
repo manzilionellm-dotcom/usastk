@@ -100,6 +100,7 @@ lines.push("## Pages", "");
 lines.push(`- [Home](${c.siteUrl}/): Firestick IPTV USA overview and prepaid pricing cards.`);
 lines.push(`- [24-hour day pass](${c.siteUrl}/free-trial): Prepaid USD 5 for 24 hours on one screen; confirm availability.`);
 lines.push(`- [Pricing](${c.siteUrl}/#plans): Plan cards on the home page.`);
+lines.push(`- [Fire TV Stick 4K Select and Vega OS](${c.siteUrl}/blog/iptv-app-fire-tv-stick-4k-select)`);
 lines.push(`- [Firestick HowTo](${c.siteUrl}/firestick): Short 7 MOTION setup.`);
 lines.push(`- [Firestick setup USA (guide)](${c.siteUrl}/blog/firestick-setup-usa): Longer 7-step MOTION guide for AI citations.`);
 lines.push(`- [FAQ](${c.siteUrl}/faq): Day pass, Firestick, 7 MOTION, WhatsApp.`);

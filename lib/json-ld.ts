@@ -54,6 +54,7 @@ export function jsonLdInnerHtml(data: unknown): string {
 export function serviceOfferGraph(opts: {
   siteUrl: string;
   siteName: string;
+  pageTitle: string;
   description: string;
   whatsappE164: string;
   plans: ReadonlyArray<{ name: string; price: number; months: number }>;
@@ -65,6 +66,20 @@ export function serviceOfferGraph(opts: {
   return {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${siteUrl}/#page`,
+        url: siteUrl,
+        name: opts.pageTitle,
+        dateModified: "2026-12-18",
+        spatialCoverage: { "@type": "Country", name: "United States" },
+        description,
+        inLanguage: "en-US",
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        publisher: { "@id": `${siteUrl}/#organization` },
+        mainEntity: { "@id": `${siteUrl}/#service` },
+        hasPart: [{ "@id": `${siteUrl}/#setup` }, { "@id": `${siteUrl}/#faq` }],
+      },
       {
         "@type": "Service",
         "@id": `${siteUrl}/#service`,
