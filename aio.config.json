@@ -135,15 +135,15 @@
       "bufferingFaq": [
         {
           "q": "Why does it freeze only after 8pm?",
-          "a": "Freezing only after 8pm is usually peak hour wireless and the ISP DNS, not the app. Switch to a 5 GHz network or Ethernet, set the DNS to 1.1.1.1, then retest. The buffering guide says ISP DNS is often slow from 8 to 11pm. Check speed on the same network you watch on."
+          "a": "Evening freezes can involve local Wi-Fi, network congestion, the player or the service. Record the time, programme, device and symptoms. Compare one supported setting at a time on the same authorized stream; a speed test alone cannot establish the cause."
         },
         {
           "q": "One channel only?",
-          "a": "If only one channel fails, tell WhatsApp which one. We switch that source on the same thread. When every other channel is fine, that note is enough. Stay in the chat and retest the channel after the switch. You do not need a new app name or a new stick for a single channel."
+          "a": "Record the affected channel, programme, time and error, and whether other channels play on the same device. Share these observations with support and confirm available diagnostic options. Do not assume a source replacement is possible or that new hardware is needed."
         },
         {
           "q": "4K Max still buffers?",
-          "a": "Turn the hardware decoder on and the software decoder off. The buffering FAQ states 25 Mbps for one stick, and an Ethernet adapter around $15 fixes most apartments. The guide says a software decoder overheats a 4K Max. Use a 5 GHz network or Ethernet, then retest during the paid day pass."
+          "a": "Check the exact Fire TV model, player version and documented decoder and adapter compatibility. Compare supported playback settings on the same authorized programme, one change at a time. Restore settings if playback worsens; buffering alone does not establish overheating or a network fault."
         },
         {
           "q": "Do I need a new Firestick?",
